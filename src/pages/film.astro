@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+<Base title="The film" description="OVERRAIDE, an experimental short film cut by machine.">
+  <video src={`${base}/media/overraide-v6.mp4`} poster={`${base}/media/bg-enter.jpg`} controls playsinline preload="metadata" style="width:100%;display:block;margin:0 0 1.5rem;background:#000"></video>
+
+  <h1>OVERRAIDE</h1>
+  <p class="meta">Experimental short film · 1 min 22 s · no dialogue</p>
+
+  <h2>Concept</h2>
+  <p>
+    A film about my own work as an editor, the part of the job nobody sees. It opens in silence, in the room where I work,
+    with a request typed to a machine. The music starts on the Enter key, and from there every cut is made by a script
+    from rules I wrote, cutting to the beat through months of my own client work, faster and faster, until the room is
+    empty and the music stops.
+  </p>
+
+  <h2>The introduction shots</h2>
+  <p>The opening room footage, up to the Enter key, was shot like this.</p>
+  <ul>
+    <li><strong>Camera.</strong> Sony FX30, S-Log3, 4K 25p, 100fps for slow motion. Samyang 24/45/75mm T1.9 cine primes and a Sony 50mm f/2.5 G.</li>
+    <li><strong>Light.</strong> Two bike lights, two monitors and the display inside the PC. Nothing else.</li>
+    <li><strong>In-camera screens.</strong> Real content on the monitors, filmed directly, so the light, reflections and moiré are real.</li>
+    <li><strong>Sound.</strong> The room itself, keyboard presses and clicks, no music until Enter is pressed.</li>
+  </ul>
+</Base>
