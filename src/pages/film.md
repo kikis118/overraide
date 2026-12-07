@@ -5,7 +5,7 @@ description: Concept and making of OVERRAIDE, an experimental short film.
 ---
 # The film
 
-![Dust drifting through monitor light, with horizontal banding. A 100fps test shot.](/media/dust-frame.jpg)
+<video src="/media/overraide-v6.mp4" poster="/media/bg-enter.jpg" controls playsinline preload="metadata" style="width:100%;display:block;background:#000"></video>
 
 ## Concept
 
