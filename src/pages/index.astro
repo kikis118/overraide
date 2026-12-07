@@ -12,7 +12,8 @@ const used = Object.entries(POST_TYPES).filter(([k]) => posts.some((p) => p.data
 <Base>
   <h1>The developmental weblog</h1>
 
-  <video class="film" src={`${base}/media/overraide-v6.mp4`} poster={`${base}/media/bg-enter.jpg`} controls playsinline preload="metadata" style="width:100%;display:block;margin:1rem 0 2rem;background:#000"></video>
+  <p class="meta" style="margin:0 0 .6rem">Photosensitivity warning. This film contains rapid cuts, flashing images and glitch effects that may affect viewers with photosensitive epilepsy.</p>
+  <video class="film" src={`${base}/media/overraide-film.mp4`} poster={`${base}/media/bg-enter.jpg`} controls playsinline preload="metadata" style="width:100%;display:block;margin:1rem 0 2rem;background:#000"></video>
 
   {used.length > 1 && (
     <div class="filters" id="filters">
