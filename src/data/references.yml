@@ -170,3 +170,43 @@ snow-la-region-centrale:
   year: 1971
   title: "La Région Centrale"
   country: "Canada"
+
+# new (beat-glitch study, Dec 2026). Check against the source, then set verified: true.
+conner-a-movie:
+  kind: film
+  authors: ["Conner, B."]
+  year: 1958
+  title: "A Movie"
+  country: "USA"
+lipsett-21-87:
+  kind: film
+  authors: ["Lipsett, A."]
+  year: 1963
+  title: "21-87"
+  country: "Canada"
+  publisher: "National Film Board of Canada"
+tscherkassky-outer-space:
+  kind: film
+  authors: ["Tscherkassky, P."]
+  year: 1999
+  title: "Outer Space"
+  country: "Austria"
+murata-monster-movie:
+  kind: artwork
+  authors: ["Murata, T."]
+  year: 2005
+  title: "Monster Movie"
+  medium: "Digital video"
+menkman-collapse-of-pal:
+  kind: artwork
+  authors: ["Menkman, R."]
+  year: 2010
+  title: "The Collapse of PAL"
+  medium: "Audiovisual performance and video"
+steyerl-2009:
+  kind: article
+  authors: ["Steyerl, H."]
+  year: 2009
+  title: "In defense of the poor image"
+  container: "e-flux journal"
+  issue: 10

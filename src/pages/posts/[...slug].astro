@@ -41,7 +41,7 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
       <div class="filmbox"><span style="color:var(--dim)">Reading · </span><span set:html={harvard(reading.data)} /></div>
     )}
 
-    {d.cover && <img src={d.cover} alt="" />}
+    {d.cover && <img src={d.cover.startsWith("/") ? import.meta.env.BASE_URL.replace(/\/$/, "") + d.cover : d.cover} alt="" />}
     <Content />
 
     {refs.length > 0 && (
@@ -50,9 +50,7 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
         <ul class="refs">
           {refs.map((r) => (
             <li>
-              <span set:html={harvard(r!.data)} />
-              {import.meta.env.DEV && !r!.data.verified && <span class="unverified"> ⚠ unverified</span>}
-            </li>
+              <span set:html={harvard(r!.data)} />            </li>
           ))}
         </ul>
       </>

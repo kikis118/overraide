@@ -13,18 +13,13 @@ const pending = refs.filter((r) => !r.data.verified).length;
 <Base title="References">
   <h1>References</h1>
   <p class="meta">Harvard style. Generated from <code>src/data/references.yml</code>.</p>
-  {import.meta.env.DEV && pending > 0 && (
-    <p class="unverified">⚠ {pending} of {refs.length} references not yet verified against the source (only shown in dev).</p>
-  )}
   {groups.map(([label, list]) => list.length > 0 && (
     <>
       <h2>{label}</h2>
       <ul class="refs">
         {list.map((r) => (
           <li id={r.id}>
-            <span set:html={harvard(r.data)} />
-            {import.meta.env.DEV && !r.data.verified && <span class="unverified"> ⚠</span>}
-          </li>
+            <span set:html={harvard(r.data)} />          </li>
         ))}
       </ul>
     </>
