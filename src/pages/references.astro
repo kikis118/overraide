@@ -12,7 +12,6 @@ const pending = refs.filter((r) => !r.data.verified).length;
 ---
 <Base title="References">
   <h1>References</h1>
-  <p class="meta">Harvard style. Generated from <code>src/data/references.yml</code>.</p>
   {groups.map(([label, list]) => list.length > 0 && (
     <>
       <h2>{label}</h2>
