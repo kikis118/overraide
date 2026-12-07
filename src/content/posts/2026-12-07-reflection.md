@@ -36,7 +36,7 @@ So the film doesn't land on automation being good or bad. Something is gained an
 
 Technically it pushed me further than anything I've made before. I treated the beat as an actual grid and cut to subdivisions of it. I wrote the glitches from scratch rather than using presets, things like macroblock swaps between the outgoing and incoming shot, pixel sorting and RGB splits. I used sound to separate the two worlds, the music low-passed in the room and full in the work. I generated one shot that never existed as footage, the wall of thumbnails with a fake depth of field. And it ends on a Gaussian splat of the empty room. Farocki's *Eye/Machine* was in my head the whole time, images made by machines for machines. This is sort of the reverse of that, an edit made by a machine for people.
 
-The glitch side owes a lot to Menkman, the idea that the glitch is the moment the medium shows itself. It's also why I took datamosh out after the first version. It's become a preset, so it shows the plugin rather than the medium. Steyerl's poor image describes the B-roll well too. Compressed, re-cut, made for a feed. It's what my work actually looks like once it's out there.
+The glitch side owes a lot to Menkman, the idea that the glitch is the moment the medium shows itself. It's also why I took datamosh out after the first version. It's become a preset, so it shows the plugin rather than the medium. Steyerl's poor image describes the B-roll well too. Compressed, re-cut, made to be scrolled past on someone's phone. It's what my work actually looks like once it's out there.
 
 ## What went wrong
 
