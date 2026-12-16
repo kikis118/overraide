@@ -57,17 +57,12 @@ I decided which glitches there should be and how they behave, and each one only 
 
 The music changes with what is on screen - muffled in the room and full over my past work - so the two worlds stay apart even when the cuts are too fast to follow. At the breakdown the letterbox opens up to full frame on a <span class="term" tabindex="0" data-tip="A 3D scene rebuilt from ordinary phone video, made of millions of soft coloured blobs. It lets a virtual camera move through the real room in ways I couldn't film.">Gaussian splat</span> of the empty room, the music opens with it, and then it cuts out and leaves the logo in silence. *Mommy* (Dolan, 2014) does something similar, where the square frame is pushed wider at the moment the character feels free. In OVERRAIDE it opens once nobody is left in the room.
 
-![The splat of the empty room as the frame opens.](/media/bg-splat.jpg)
+The splat (Kerbl et al., 2023) is of my own room, and the same room can be explored here - click to enter, then drag to look around. I filmed the empty room with my phone, walking slowly around it, and trained the splat from that footage in <span class="term" tabindex="0" data-tip="Postshot is a desktop app that turns ordinary video or photos into a Gaussian splat by training it on the graphics card. I trained this one on an RTX 3080 Ti.">Postshot</span> on my own PC. The raw result was a 708 MB file, which I then cleaned up in Blender - removing the floaters and the noise around the edges of the room - and compressed into a 48 MB version of around 1.5 million splats that runs in a browser. In the film the camera moves through this room in a way no person could film, the same idea as *La Région Centrale* (Snow, 1971), and here the viewer can do the same.
+
+<div class="embed splat"><iframe src="../../room/embed.html" title="The room as an interactive Gaussian splat" loading="lazy" allow="fullscreen"></iframe></div>
 
 ## Theory and influences
 
 *A Movie* (Conner, 1958) and *21-87* (Lipsett, 1963) are both built out of footage shot for something else, and my B-roll works as my own found footage. *Monster Movie* (Murata, 2005) used datamosh as art long before it became a preset. Steyerl's poor image (2009) describes the B-roll well, compressed and re-cut many times over. *Eye/Machine* (Farocki, 2001–03) is about images made by machines for other machines, whereas this is a machine editing a person's footage for people to watch.
 
 O'Pray (2003) describes most avant-garde film as made by hand, one person doing every job, and v1 was exactly that. This version keeps that part - I shot or cut every frame at some point - and hands only the editing itself over to the machine.
-
-## The room in 3D
-
-The ending of the film is a <span class="term" tabindex="0" data-tip="A 3D scene rebuilt from ordinary video, made of millions of soft coloured blobs (splats) that together look like a photograph from any angle.">Gaussian splat</span> (Kerbl et al., 2023) of my room, and the same room can be explored below. I filmed the empty room with my phone, walking slowly around it, and trained the splat from that footage in <span class="term" tabindex="0" data-tip="Postshot is a desktop app that turns ordinary video or photos into a Gaussian splat by training it on the graphics card. I trained this one on an RTX 3080 Ti.">Postshot</span> on my own PC. The raw result was a 708 MB file, which I then cleaned up in Blender - removing the floaters and the noise around the edges of the room - and compressed into a 48 MB version of around 1.5 million splats that runs in a browser. In the film the camera moves through this room in a way no person could film, the same idea as *La Région Centrale* (Snow, 1971), and here the viewer can do the same.
-
-<div class="embed splat"><iframe src="../../room/embed.html" title="The room as an interactive Gaussian splat" loading="lazy" allow="fullscreen"></iframe></div>
-
