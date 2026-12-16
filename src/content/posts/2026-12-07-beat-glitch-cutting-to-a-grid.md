@@ -59,7 +59,7 @@ The music changes with what is on screen - muffled in the room and full over my 
 
 ![The splat of the empty room as the frame opens.](/media/bg-splat.jpg)
 
-## Where it sits
+## Theory and influences
 
 *A Movie* (Conner, 1958) and *21-87* (Lipsett, 1963) are both built out of footage shot for something else, and my B-roll works as my own found footage. *Monster Movie* (Murata, 2005) used datamosh as art long before it became a preset. Steyerl's poor image (2009) describes the B-roll well, compressed and re-cut many times over. *Eye/Machine* (Farocki, 2001–03) is about images made by machines for other machines, whereas this is a machine editing a person's footage for people to watch.
 

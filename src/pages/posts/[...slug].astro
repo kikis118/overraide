@@ -46,7 +46,8 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
     )}
 
     {d.cover && <img src={d.cover.startsWith("/") ? import.meta.env.BASE_URL.replace(/\/$/, "") + d.cover : d.cover} alt="" />}
-    <Content />
+    <p class="hint"><b>Click any image</b> to open it full screen, then click again to zoom in and move around it. Arrow keys go to the next image, Esc closes. <b>Words with a dotted underline</b> explain themselves when you hover over them.</p>
+    <div class="post-body"><Content /></div>
 
     {refs.length > 0 && (
       <>
@@ -60,4 +61,82 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
       </>
     )}
   </article>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <span class="count" id="lbCount"></span>
+    <button class="x" id="lbX" aria-label="Close">×</button>
+    <button class="prev" id="lbPrev" aria-label="Previous image">‹</button>
+    <button class="next" id="lbNext" aria-label="Next image">›</button>
+    <div class="stage" id="lbStage"><img id="lbImg" alt="" /></div>
+    <div class="cap" id="lbCap"></div>
+  </div>
+
+  <script>
+    const $ = (q: string) => document.querySelector(q) as HTMLElement;
+    const imgs = [...document.querySelectorAll<HTMLImageElement>(".post-body img")];
+    // wrap each image in a figure with its alt text as a visible caption and an enlarge badge
+    imgs.forEach((img, i) => {
+      const fig = document.createElement("figure");
+      fig.className = "zoom";
+      const wrap = document.createElement("span");
+      wrap.className = "wrap-img";
+      wrap.tabIndex = 0;
+      wrap.setAttribute("role", "button");
+      wrap.setAttribute("aria-label", "Open image full screen");
+      const holder = img.closest("p") && img.closest("p")!.children.length === 1 ? img.closest("p")! : img;
+      holder.replaceWith(fig);
+      wrap.append(img);
+      const badge = document.createElement("span");
+      badge.className = "badge";
+      badge.textContent = "⤢ click to enlarge";
+      wrap.append(badge);
+      fig.append(wrap);
+      if (img.alt) { const c = document.createElement("figcaption"); c.textContent = img.alt; fig.append(c); }
+      wrap.addEventListener("click", () => open(i));
+      wrap.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(i); } });
+    });
+
+    const lb = $("#lb"), lbImg = $("#lbImg") as HTMLImageElement;
+    let cur = 0, zoom = false;
+    function show() {
+      const img = imgs[cur];
+      lbImg.src = img.currentSrc || img.src;
+      lbImg.alt = img.alt;
+      $("#lbCount").textContent = `${cur + 1} / ${imgs.length}`;
+      $("#lbCap").innerHTML = (img.alt ? img.alt.replace(/[<>&]/g, "") : "") + "<small>Click the image to zoom in, move the mouse to look around. Arrow keys or swipe for the next one, Esc to close.</small>";
+      unzoom();
+    }
+    function open(i: number) { cur = i; show(); lb.classList.add("open"); document.body.style.overflow = "hidden"; $("#lbX").focus(); }
+    function close() { lb.classList.remove("open"); document.body.style.overflow = ""; unzoom(); }
+    function step(d: number) { cur = (cur + d + imgs.length) % imgs.length; show(); }
+    function unzoom() { zoom = false; lb.classList.remove("zoomed"); lbImg.style.transform = ""; lbImg.style.transformOrigin = "center"; }
+    function pan(e: MouseEvent) {
+      const r = lbImg.getBoundingClientRect();
+      const base = { w: r.width / (zoom ? 2.5 : 1), h: r.height / (zoom ? 2.5 : 1) };
+      const x = Math.min(1, Math.max(0, (e.clientX - (r.left + r.width / 2 - base.w / 2)) / base.w));
+      const y = Math.min(1, Math.max(0, (e.clientY - (r.top + r.height / 2 - base.h / 2)) / base.h));
+      lbImg.style.transformOrigin = `${x * 100}% ${y * 100}%`;
+    }
+    lbImg.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (zoom) { unzoom(); return; }
+      pan(e); zoom = true; lb.classList.add("zoomed"); lbImg.style.transform = "scale(2.5)";
+    });
+    lbImg.addEventListener("mousemove", (e) => { if (zoom) pan(e); });
+    $("#lbX").onclick = close;
+    $("#lbPrev").onclick = () => step(-1);
+    $("#lbNext").onclick = () => step(1);
+    lb.addEventListener("click", (e) => { const t = e.target as HTMLElement; if (t.id === "lbStage" || t.id === "lb" || t.id === "lbCap") close(); });
+    addEventListener("keydown", (e) => {
+      if (!lb.classList.contains("open")) return;
+      if (e.key === "Escape") close(); else if (e.key === "ArrowRight") step(1); else if (e.key === "ArrowLeft") step(-1);
+    });
+    let sx: number | null = null, sy = 0;
+    $("#lbStage").addEventListener("touchstart", (e) => { if (e.touches.length === 1) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; } }, { passive: true });
+    $("#lbStage").addEventListener("touchend", (e) => {
+      if (sx === null || zoom) return;
+      const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1); else if (dy > 90) close();
+    });
+  </script>
 </Base>
