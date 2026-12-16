@@ -23,6 +23,7 @@ h1 { font-size: 2.1rem; margin: .2em 0 .3em; }
 h2 { font-size: 1.35rem; margin-top: 2em; }
 .meta { font: 13px var(--mono); color: var(--dim); display: flex; gap: 14px; flex-wrap: wrap; }
 .tag { color: var(--warm); text-transform: uppercase; letter-spacing: .06em; }
+.tag.submission { color: #fff; background: #c8102e; padding: 1px 6px; border-radius: 3px; }
 img, video, iframe { max-width: 100%; border-radius: 4px; display: block; }
 img, video { height: auto; }
 .embed { position: relative; aspect-ratio: 16 / 9; margin: 1.5em 0; }

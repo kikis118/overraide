@@ -1,9 +1,10 @@
 ---
 title: "OVERRAIDE, the project cut by machine"
-type: technical-test
+type: journal
 date: 2026-12-07
-summary: "All my footage, none of my cuts. A minute of film made by a script from rules I wrote, cut to the beat, glitching on every handover."
+summary: "Everything in it I shot or edited myself at some point, but this time I didn't cut any of it. A script did, from rules I wrote, cut to the beat and glitching on every cut."
 draft: false
+submission: true
 cover: "/media/bg-enter.jpg"
 refs: [arnulf-rainer, the-flicker, conner-a-movie, lipsett-21-87, menkman-2011, murata-monster-movie, steyerl-2009, eye-machine, man-with-a-movie-camera, whitney-catalog, opray-2003, ramey-2016, russett-starr, mommy]
 ---

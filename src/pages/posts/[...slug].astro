@@ -26,6 +26,7 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
   <article>
     <div class="meta">
       <span class="tag">{POST_TYPES[d.type]}</span>
+      {d.submission && <span class="tag submission">Coursework submission</span>}
       <span>Last edited <time datetime={d.date.toISOString()}>{fmt(d.date)}</time></span>
       <span>{words.toLocaleString("en-GB")} words</span>
       {d.day && <span>Shoot day {d.day}{d.setups?.length ? ` - setups ${d.setups.join(", ")}` : ""}</span>}

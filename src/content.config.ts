@@ -22,6 +22,8 @@ const posts = defineCollection({
       summary: z.string().optional(),
       draft: z.boolean().default(false),
       cover: z.string().optional(),
+      // the post that covers the submitted film
+      submission: z.boolean().default(false),
       // works discussed / cited: ids from src/data/references.yml
       refs: z.array(reference("references")).default([]),
       // Film Review
