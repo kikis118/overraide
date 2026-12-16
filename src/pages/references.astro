@@ -4,9 +4,16 @@ import Base from "../layouts/Base.astro";
 import { harvard, sortKey } from "../lib/harvard";
 
 const refs = (await getCollection("references")).sort((a, b) => sortKey(a.data).localeCompare(sortKey(b.data)));
+// films and works: only the ones the published posts and the proposal actually discuss
+const posts = await getCollection("posts", (p) => !p.data.draft);
+const cited = new Set([
+  ...posts.flatMap((p) => [...p.data.refs, p.data.film?.ref, p.data.reading].filter(Boolean).map((r: any) => r.id)),
+  // cited in the proposal page
+  "man-with-a-movie-camera", "eye-machine", "arnulf-rainer", "the-flicker", "whitney-catalog", "snow-la-region-centrale",
+]);
 const groups = [
   ["Reading", refs.filter((r) => ["book", "chapter", "article", "web"].includes(r.data.kind))],
-  ["Films and works", refs.filter((r) => ["film", "artwork"].includes(r.data.kind))],
+  ["Films and works", refs.filter((r) => ["film", "artwork"].includes(r.data.kind) && cited.has(r.id))],
 ] as const;
 const pending = refs.filter((r) => !r.data.verified).length;
 ---

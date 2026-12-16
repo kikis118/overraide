@@ -5,7 +5,7 @@ date: 2026-12-07
 summary: "All my footage, none of my cuts. A minute of film made by a script from rules I wrote, cut to the beat, glitching on every handover."
 draft: false
 cover: "/media/bg-enter.jpg"
-refs: [arnulf-rainer, the-flicker, conner-a-movie, lipsett-21-87, menkman-2011, murata-monster-movie, steyerl-2009, eye-machine, man-with-a-movie-camera, whitney-catalog, opray-2003, ramey-2016, russett-starr]
+refs: [arnulf-rainer, the-flicker, conner-a-movie, lipsett-21-87, menkman-2011, murata-monster-movie, steyerl-2009, eye-machine, man-with-a-movie-camera, whitney-catalog, opray-2003, ramey-2016, russett-starr, mommy]
 ---
 
 Every frame in this has a story. The red doorway, the skull mask in front of the sign, the hands on the keys, the riders. I shot them or cut them myself at some point over the last few months, for a client, for a deadline, for someone's channel. None of them were made for this film. What I wanted to find out is what happens to all of that when I'm not the one cutting it anymore.
@@ -126,7 +126,7 @@ The first versions had the rhythm right almost straight away, but you couldn't t
 
 ## The ending
 
-At the breakdown the letterbox opens out to full frame on the Gaussian splat of the empty room, and the sound opens with it. The logo comes up, the music gets cut off mid-phrase, and the logo just stays there for three seconds of silence before it fades out.
+At the breakdown the letterbox opens out to full frame on the Gaussian splat of the empty room, and the sound opens with it. The logo comes up, the music gets cut off mid-phrase, and the logo just stays there for three seconds of silence before it fades out. Dolan does something like this in *Mommy*, where the narrow square frame gets pushed open to full width at the one moment the character feels free. Here it opens up at the moment the person is gone.
 
 ![The music stops, the logo stays.](/media/bg-logo.jpg)
 
