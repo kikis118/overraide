@@ -61,25 +61,27 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 3em 0; }
 }
 .term:hover::after, .term:focus::after { opacity: 1; }
 
-/* examiner hint at the top of each post */
-.hint { margin: 0 0 1.4rem; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--dim); font-size: 15px; line-height: 1.5; }
-.hint b { color: var(--text); font-weight: 600; }
+/* small how-to line at the top of each post */
+.hint { display: flex; align-items: center; gap: 8px; margin: 0 0 .8rem; color: var(--dim); font-size: 13px; line-height: 1.4; }
+.hint .i { flex: none; display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; border: 1px solid var(--dim); font: italic 600 11px/1 Georgia, serif; }
+.hint .dotted { border-bottom: 1px dotted var(--dim); }
 
 /* clickable post images, with their caption underneath */
 figure.zoom { margin: 1.4rem 0; }
 figure.zoom .wrap-img { position: relative; display: block; cursor: zoom-in; }
 figure.zoom img { display: block; width: 100%; height: auto; margin: 0; }
-figure.zoom .badge { position: absolute; right: 10px; bottom: 10px; padding: 4px 9px; border-radius: 99px; background: rgba(0,0,0,.72); color: #fff; font-size: 12px; letter-spacing: .04em; opacity: .0; transition: opacity .15s; pointer-events: none; }
+figure.zoom .badge { position: absolute; right: 8px; bottom: 8px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 6px; background: rgba(0,0,0,.6); color: #fff; font-size: 15px; opacity: .55; transition: opacity .15s; pointer-events: none; }
 figure.zoom .wrap-img:hover .badge, figure.zoom .wrap-img:focus .badge { opacity: 1; }
-@media (hover: none) { figure.zoom .badge { opacity: 1; } }
+figure.zoom .wrap-img:hover img { filter: brightness(1.08); }
+@media (hover: none) { figure.zoom .badge { position: absolute; right: 8px; bottom: 8px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 6px; background: rgba(0,0,0,.6); color: #fff; font-size: 15px; opacity: .55; transition: opacity .15s; pointer-events: none; } }
 figure.zoom figcaption { margin-top: .45rem; color: var(--dim); font-size: 14px; line-height: 1.45; }
 
 /* full-screen viewer */
 .lb { position: fixed; inset: 0; z-index: 50; background: rgba(4,5,7,.97); display: none; flex-direction: column; }
 .lb.open { display: flex; }
 .lb .stage { flex: 1; min-height: 0; overflow: hidden; display: grid; place-items: center; padding: 56px 64px 8px; }
-.lb .stage img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; transition: transform .15s ease-out; transform-origin: center; user-select: none; -webkit-user-drag: none; }
-.lb.zoomed .stage img { cursor: zoom-out; transition: none; }
+.lb .stage img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; will-change: transform; transform-origin: center; user-select: none; -webkit-user-drag: none; }
+.lb.zoomed .stage img { cursor: zoom-out; }
 .lb .cap { padding: 10px 16px 18px; max-width: 900px; margin: 0 auto; width: 100%; color: #c0c5cc; font-size: 15px; text-align: center; }
 .lb .cap small { display: block; margin-top: 4px; color: var(--dim); font-size: 12px; letter-spacing: .04em; }
 .lb button { position: absolute; background: rgba(255,255,255,.07); color: var(--text); border: 1px solid #2a313b; border-radius: 99px; width: 44px; height: 44px; font: 22px/1 system-ui, sans-serif; cursor: pointer; z-index: 2; }

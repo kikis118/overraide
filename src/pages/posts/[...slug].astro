@@ -24,6 +24,7 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
 ---
 <Base title={d.title} description={d.summary}>
   <article>
+    <p class="hint"><span class="i" aria-hidden="true">i</span><span>Click any image to enlarge it, scroll to zoom. Hover over <span class="dotted">dotted words</span> for an explanation.</span></p>
     <div class="meta">
       <span class="tag">{POST_TYPES[d.type]}</span>
       {d.submission && <span class="tag submission">Coursework submission</span>}
@@ -46,7 +47,6 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
     )}
 
     {d.cover && <img src={d.cover.startsWith("/") ? import.meta.env.BASE_URL.replace(/\/$/, "") + d.cover : d.cover} alt="" />}
-    <p class="hint"><b>Click any image</b> to open it full screen, then click again to zoom in and move around it. Arrow keys go to the next image, Esc closes. <b>Words with a dotted underline</b> explain themselves when you hover over them.</p>
     <div class="post-body"><Content /></div>
 
     {refs.length > 0 && (
@@ -88,7 +88,8 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
       wrap.append(img);
       const badge = document.createElement("span");
       badge.className = "badge";
-      badge.textContent = "⤢ click to enlarge";
+      badge.textContent = "⤢";
+      badge.title = "Click to enlarge";
       wrap.append(badge);
       fig.append(wrap);
       if (img.alt) { const c = document.createElement("figcaption"); c.textContent = img.alt; fig.append(c); }
@@ -103,26 +104,50 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
       lbImg.src = img.currentSrc || img.src;
       lbImg.alt = img.alt;
       $("#lbCount").textContent = `${cur + 1} / ${imgs.length}`;
-      $("#lbCap").innerHTML = (img.alt ? img.alt.replace(/[<>&]/g, "") : "") + "<small>Click the image to zoom in, move the mouse to look around. Arrow keys or swipe for the next one, Esc to close.</small>";
-      unzoom();
+      $("#lbCap").innerHTML = (img.alt ? img.alt.replace(/[<>&]/g, "") : "") + "<small>Scroll or click to zoom, move the mouse to look around - arrows for the next image, Esc to close</small>";
+      reset();
     }
     function open(i: number) { cur = i; show(); lb.classList.add("open"); document.body.style.overflow = "hidden"; $("#lbX").focus(); }
-    function close() { lb.classList.remove("open"); document.body.style.overflow = ""; unzoom(); }
+    function close() { lb.classList.remove("open"); document.body.style.overflow = ""; reset(); }
     function step(d: number) { cur = (cur + d + imgs.length) % imgs.length; show(); }
-    function unzoom() { zoom = false; lb.classList.remove("zoomed"); lbImg.style.transform = ""; lbImg.style.transformOrigin = "center"; }
-    function pan(e: MouseEvent) {
+    // smooth zoom - the image eases towards a target scale and focus point every frame
+    let scale = 1, target = 1, ox = 50, oy = 50, tx = 50, ty = 50, raf = 0;
+    function tick() {
+      scale += (target - scale) * 0.14;
+      ox += (tx - ox) * 0.14; oy += (ty - oy) * 0.14;
+      if (Math.abs(target - scale) < 0.002 && Math.abs(tx - ox) < 0.05 && Math.abs(ty - oy) < 0.05) { scale = target; ox = tx; oy = ty; raf = 0; }
+      lbImg.style.transformOrigin = `${ox}% ${oy}%`;
+      lbImg.style.transform = scale > 1.001 ? `scale(${scale})` : "";
+      lb.classList.toggle("zoomed", target > 1);
+      zoom = target > 1;
+      if (raf) raf = requestAnimationFrame(tick);
+    }
+    function run() { if (!raf) raf = requestAnimationFrame(tick); }
+    function unzoom() { target = 1; tx = 50; ty = 50; run(); }
+    function reset() { scale = target = 1; ox = oy = tx = ty = 50; lbImg.style.transform = ""; lbImg.style.transformOrigin = "center"; lb.classList.remove("zoomed"); zoom = false; }
+    function aim(e: MouseEvent) {
+      // focus point under the cursor, measured on the unscaled image
       const r = lbImg.getBoundingClientRect();
-      const base = { w: r.width / (zoom ? 2.5 : 1), h: r.height / (zoom ? 2.5 : 1) };
-      const x = Math.min(1, Math.max(0, (e.clientX - (r.left + r.width / 2 - base.w / 2)) / base.w));
-      const y = Math.min(1, Math.max(0, (e.clientY - (r.top + r.height / 2 - base.h / 2)) / base.h));
-      lbImg.style.transformOrigin = `${x * 100}% ${y * 100}%`;
+      const w = r.width / scale, h = r.height / scale;
+      const left = r.left + r.width / 2 - w / 2, top = r.top + r.height / 2 - h / 2;
+      tx = Math.min(100, Math.max(0, (e.clientX - left) / w * 100));
+      ty = Math.min(100, Math.max(0, (e.clientY - top) / h * 100));
     }
     lbImg.addEventListener("click", (e) => {
       e.stopPropagation();
-      if (zoom) { unzoom(); return; }
-      pan(e); zoom = true; lb.classList.add("zoomed"); lbImg.style.transform = "scale(2.5)";
+      if (target > 1) { unzoom(); return; }
+      aim(e); target = 1.6; run();
     });
-    lbImg.addEventListener("mousemove", (e) => { if (zoom) pan(e); });
+    lbImg.addEventListener("mousemove", (e) => { if (target > 1) { aim(e); run(); } });
+    $("#lbStage").addEventListener("wheel", (e) => {
+      e.preventDefault();
+      aim(e);
+      // proportional to how far you scroll, so trackpads and mouse wheels feel the same
+      const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
+      target = Math.min(2.5, Math.max(1, target * Math.exp(-d * 0.0012)));
+      if (target < 1.02) target = 1;
+      run();
+    }, { passive: false });
     $("#lbX").onclick = close;
     $("#lbPrev").onclick = () => step(-1);
     $("#lbNext").onclick = () => step(1);
