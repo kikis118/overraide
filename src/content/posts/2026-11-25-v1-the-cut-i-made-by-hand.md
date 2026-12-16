@@ -26,6 +26,11 @@ The eyes are the one thing the film keeps returning to. This comes from Kuleshov
 
 ## Shooting it
 
+- **Camera.** Sony FX30, S-Log3, 4K 25p, 100fps for slow motion. Samyang 24/45/75mm T1.9 cine primes and a Sony 50mm f/2.5 G.
+- **Light.** Two bike lights, two monitors and the display inside the PC. Nothing else.
+- **In-camera screens.** Real content on the monitors, filmed directly, so the light, reflections and moiré are real.
+- **Sound.** The room itself, keyboard presses and clicks, no music until Enter is pressed.
+
 Everything was shot on a Sony FX30 in S-Log3, 4K 25p, with 100fps for the slow motion, on Samyang cine primes. The whole film is lit by two bike lights and the light coming off the monitors, nothing else. That only works because the FX30 is very good in low light - its dual base ISO means it can sit at a high ISO without the image falling apart, so the monitors can act as the key light whilst the room stays dark around them. The screens are filmed for real, in camera, so the moiré, the banding and the reflections on the desk are all real as well.
 
 ![The room, lit by the monitors and nothing else.](/media/v1-wide.jpg)
