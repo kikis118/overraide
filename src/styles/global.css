@@ -92,3 +92,7 @@ figure.zoom figcaption { margin-top: .45rem; color: var(--dim); font-size: 14px;
 .lb .prev { left: 12px; } .lb .next { right: 12px; }
 .lb .count { position: absolute; top: 22px; left: 16px; font-size: 12px; letter-spacing: .12em; color: var(--dim); }
 @media (max-width: 699px) { .lb .stage img { max-width: calc(100vw - 16px); } .lb .stage { padding: 56px 8px 8px; } .lb .prev, .lb .next { display: none; } }
+
+/* the main coursework post, highlighted subtly in the list */
+.card.main { border-left: 2px solid #c8102e; padding-left: 14px; background: linear-gradient(90deg, rgba(200,16,46,.06), transparent 60%); }
+.mainpost { color: #e07a8a; font-size: 12px; letter-spacing: .04em; }

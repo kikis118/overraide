@@ -19,10 +19,11 @@ const fmt = (d: Date) => d.toLocaleDateString("en-GB", { day: "numeric", month: 
 
   {posts.length === 0 && <p>No posts yet. Run <code>npm run new -- proposal "My proposal"</code>.</p>}
   {posts.map((p) => (
-    <a class="card" href={`${base}/posts/${p.id}/`} data-type={p.data.type}>
+    <a class={p.data.submission ? "card main" : "card"} href={`${base}/posts/${p.id}/`} data-type={p.data.type}>
       <div class="meta">
         <span class="tag">{POST_TYPES[p.data.type]}</span>
         <span class="tag submission">Coursework 2 submission</span>
+        {p.data.submission && <span class="mainpost">Main post</span>}
         <span>Last edited <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></span>
         <span>{wordCount(p.body).toLocaleString("en-GB")} words</span>
         {p.data.draft && <span class="unverified">draft</span>}
