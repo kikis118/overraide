@@ -22,8 +22,6 @@ Murch (2001) ranks emotion first in a cut at 51%, and rhythm only third at 10%. 
 
 What surprised me is that the film still produces meaning anyway. That is Kuleshov - the audience builds meaning from what is placed next to what, whether anyone intended it or not. The machine put a skull mask next to my eyes through a random choice, and the viewer still reads something into it. Some of the strongest moments are ones I would never have made, which makes me slightly uncomfortable. So the film does not say whether automation is good or bad - some things get better, and some things are lost.
 
-![One of the juxtapositions the machine made, not me.](/media/bg-skull.jpg)
-
 ## Technique and influences
 
 Technically it pushed me further than anything I have made before - cutting to a beat grid, writing glitches from scratch and ending on a Gaussian splat. Menkman's (2011) idea of the glitch as the moment the medium shows itself is why I dropped datamosh, as it has become a preset. Steyerl's poor image (2009) describes the B-roll, compressed and re-cut. *Eye/Machine* (Farocki, 2001–03) is images made by machines for machines, whereas this is a machine editing for people.
