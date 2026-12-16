@@ -5,7 +5,7 @@ date: 2026-12-07
 summary: "All my footage, none of my cuts. A minute of film made by a script from rules I wrote, cut to the beat, glitching on every handover."
 draft: false
 cover: "/media/bg-enter.jpg"
-refs: [arnulf-rainer, the-flicker, conner-a-movie, lipsett-21-87, menkman-2011, murata-monster-movie, steyerl-2009, eye-machine]
+refs: [arnulf-rainer, the-flicker, conner-a-movie, lipsett-21-87, menkman-2011, murata-monster-movie, steyerl-2009, eye-machine, man-with-a-movie-camera, whitney-catalog, opray-2003, ramey-2016, russett-starr]
 ---
 
 Every frame in this has a story. The red doorway, the skull mask in front of the sign, the hands on the keys, the riders. I shot them or cut them myself at some point over the last few months, for a client, for a deadline, for someone's channel. None of them were made for this film. What I wanted to find out is what happens to all of that when I'm not the one cutting it anymore.
@@ -13,6 +13,14 @@ Every frame in this has a story. The red doorway, the skull mask in front of the
 So the idea is simple, sort of. All the footage is mine, but I didn't make a single cut by hand. I wrote the rules down instead. What goes where, what each part looks like, what the cuts have to obey, and what is never allowed. Then a script makes every cut, every glitch and every level change from those rules. If I change one rule, the whole minute re-cuts itself. The film is about an editor handing his job over to a machine, and that's literally how it was made. The script was built with Claude Code, same as the rest of the tools on this project.
 
 ![Hands on the keyboard, before anything happens.](/media/bg-keys.jpg)
+
+## Why the machine cuts
+
+After v1 (the cut I made by hand), I could have just re-edited it myself. What pulled me towards letting the machine take over completely was the variations. Once the rules were written down, I could change one number, the random seed, and get a completely different film out of the exact same rules and the exact same footage. Different shots, different order, different glitches, same rhythm. I ended up watching version after version side by side, and that was genuinely more interesting than any single cut. Some of them found things I'd never have put together. Some of them were rubbish. But every one of them was a real edit that nobody had made.
+
+That's also where the film's position comes from. Like v1, it doesn't take a side. It doesn't say the machine is better or worse than me, it just lets the technology do the thing, at the level it can actually do it right now, and shows the result. The ambivalence isn't something I wrote into it, it's what happens when you actually hand the job over.
+
+There's history behind this. Vertov wanted the camera to be a machine eye that sees better than a person can, and he put the editor on screen to show that the film is made, not found. Russett and Starr's history of experimental animation already has John Whitney building films out of a repurposed military computer in the early sixties, with *Catalog* (1961) as a sort of showreel of what the machine could do. And Ramey's book on experimental filmmaking is literally subtitled *Break the Machine*, the idea that you get somewhere new by using the tools in a way they weren't meant to be used. An edit where the editor writes rules and then steps away is sort of my version of that.
 
 ## Silence first
 
@@ -125,5 +133,7 @@ At the breakdown the letterbox opens out to full frame on the Gaussian splat of 
 ## Where it sits
 
 Kubelka's *Arnulf Rainer* and Conrad's *The Flicker* are where the idea of the cut as the actual content comes from. Conner's *A Movie* and Lipsett's *21-87* build something new out of footage that was made for something else, and in a way my B-roll is my own found footage. Menkman's writing on glitch, the moment the medium shows itself, is basically the brief for every transition in this. Murata's *Monster Movie* made datamosh into art long before it became a preset, which is exactly why I took it out. Steyerl's poor image describes the B-roll pretty well too. Compressed, re-cut, made to be scrolled past on someone's phone. Farocki's *Eye/Machine* is about images made by machines for machines. This is sort of the other way around, an edit made by a machine, out of a person's footage, for people to watch.
+
+O'Pray describes avant-garde film as something mostly made by hand, the artisanal mode, one person doing every job. v1 was exactly that. This version keeps the artisanal part, every frame shot or cut by me at some point, and hands only the final step to a machine. That's the line the film sits on, between the hand-made and the automated.
 
 In the end the film runs a minute and 22 seconds. Almost fourteen seconds of silent room, a bit over a minute of music, three seconds of silence. 138 shots, and not one frame repeated.
