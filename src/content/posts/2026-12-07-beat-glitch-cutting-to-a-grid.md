@@ -29,7 +29,7 @@ The film opens in the room with no music, only the keys, the mouse and the hum o
 
 ## Two worlds
 
-After the drop the film switches between two looks. The room stays blue and natural, the shots are held longer with a slow push-in, and the music is muffled as if it is coming through a wall - a <span class="term" tabindex="0" data-tip="A filter that only lets the low sounds through. Everything above 380 Hz (vocals, hi-hats, detail) is cut, which is why it sounds like it's in the next room.">low-pass filter at 380 Hz</span> that switches on whenever the room is on screen. My past work is red, with scanlines, full sound and much faster cuts. Both sit inside the same wide letterbox, so it still reads as one film.
+After the drop the film switches between two looks. The room stays blue and natural, the shots are held longer with a slow push-in, and the music is muffled as if it is coming from my headphones or the computer - a <span class="term" tabindex="0" data-tip="A filter that only lets the low sounds through. Everything above 380 Hz (vocals, hi-hats, detail) is cut, so the music sounds like it is leaking from headphones or the computer speakers in the room, rather than playing for the viewer.">low-pass filter at 380 Hz</span> that switches on whenever the room is on screen. My past work is red, with scanlines, full sound and much faster cuts. Both sit inside the same wide letterbox, so it still reads as one film.
 
 ![The two worlds, one cut apart. The room in blue, my past work in red.](/media/tech-worlds.jpg)
 
