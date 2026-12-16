@@ -1,9 +1,9 @@
 ---
-title: "v1: the cut I made by hand"
+title: "v1, the cut I made by hand"
 type: journal
-date: 2026-10-10
+date: 2026-11-25
 summary: "The first full cut, shot and edited entirely by me, and the template for everything after."
-draft: true
+draft: false
 cover: "/media/v1-eyes.jpg"
 refs: []
 ---
@@ -18,8 +18,8 @@ It follows one person at a desk through a single sitting. The room is quiet and 
 
 ![The machine's answer.](/media/v1-reply.jpg)
 
-It was the first time the whole idea sat on one timeline, so it showed me what was working: the real screens filmed in camera, the eyes, the room itself. It also showed me what wasn't. The feedback was that it's too narrative. It tells the idea in order, like a story with the dialogue taken out.
+It was the first time the whole idea sat on one timeline, so it showed me what was working. The real screens filmed in camera, the eyes, the room itself. It also showed me what wasn't. It explained itself. It told the idea in order, like a story with the dialogue taken out, and once you'd understood it there wasn't much left to experience.
 
 ![The eyes, which I keep coming back to.](/media/v1-eyes.jpg)
 
-That's where I turned towards technology. v1 is all my hand, so the next question was what happens when I stop making the cuts: write the rules down, and let a tool cut the same footage, and my past work, to the beat. v1 stays in this diary as the baseline, the cut made entirely by a person, to compare everything else against.
+That's where I turned towards technology. v1 is all my hand, so the next question was what happens when I stop making the cuts. Write the rules down, and let a tool cut the same footage, and my past work, to the beat. v1 stays in this diary as the baseline, the cut made entirely by a person, to compare everything else against.

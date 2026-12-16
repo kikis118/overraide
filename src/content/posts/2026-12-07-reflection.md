@@ -1,7 +1,7 @@
 ---
 title: "Reflection"
 type: reflection
-date: 2026-12-07
+date: 2026-12-06
 summary: "Looking back at the film, what it set out to do, what I actually did, what the machine did, and what's left of the editor when he isn't the one cutting."
 draft: false
 cover: "/media/bg-splat.jpg"
@@ -26,9 +26,13 @@ The brief asks for something personal and artisanal, and this is where I think t
 
 On one hand, I didn't cut it. Every cut, every glitch, every level change was made by the script. On the other hand, it never felt like doing less work. It felt like editing from further away. Every decision was still mine, it just happened one level up. I decided the rules, I picked every source and threw a lot of them away, I picked fifteen frames that had to be in it, and I watched every render and changed the rules when something felt wrong. Most of my time went into saying no. No repeated frames, no plugin-looking glitches, no sponsor footage, not too red, not too loud. The hand is in the rules and in the rejections, not in the cuts.
 
+![The hand, before the script takes over.](/media/bg-keys.jpg)
+
 Walter Murch's "rule of six" ranks what matters in a cut, and emotion comes first at 51%, story second, and rhythm only third at 10%. Watching the renders back, that's exactly the gap. The machine is perfect at the 10%. Every cut lands within a frame of the beat. But it has no idea about the 51%. A human editor would cut a frame early because a look lands better, or hold a shot because it deserves it. The machine never does that. It doesn't know which frames matter to me. Every single frame in this film has a story I could tell you, where it was shot, who was in the room, what it was originally cut for and what deadline it was cut against. The machine knows none of that, and that was the point. Some of the most meaningful shots go past in eight frames because that's where the grid put them.
 
 What surprised me is that the film still produces meaning anyway. The Kuleshov effect says the audience builds meaning from what's put next to what, whether or not anyone intended it. The machine puts a skull mask next to my eyes, or a window silhouette next to a game cinematic, purely because of a weighted random choice, and you still read something into it. Some of the best moments in the film are juxtapositions I would never have made. That's the bit I find genuinely uncomfortable, and I think it's the most honest thing the film says about automation.
+
+![One of the juxtapositions the machine made, not me.](/media/bg-skull.jpg)
 
 So the film doesn't land on automation being good or bad. Something is gained and something goes missing at the same time. That ambivalence was in the proposal, and I think the final film actually holds it better than the first version did, because it doesn't have a story to resolve.
 
@@ -49,3 +53,5 @@ There's an ethical side I had to keep checking too. Most of the B-roll is client
 If I kept going, I'd want to let the machine make more of the actual choices, which footage, in which order, maybe even which rules, and see how far it can go before it stops feeling like mine. I'd also want to show the handover more physically, maybe by playing the human cut and the machine cut of the same footage side by side, or by letting the audience switch between them. And I'd like to test the 51% problem properly. Could the machine learn which frames I hold for longer, from my old project files, and would that make it better, or just make it a better copy of me?
 
 For now I'm happy with it being a minute and a bit. It starts with a person asking a machine to do his job, and it ends the moment the music stops, with the room empty and the logo just sitting there. That's about as clearly as I can say what the project is about without explaining it.
+
+![The room empty, the logo just sitting there.](/media/bg-logo.jpg)

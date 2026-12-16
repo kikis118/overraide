@@ -27,7 +27,7 @@ const used = Object.entries(POST_TYPES).filter(([k]) => posts.some((p) => p.data
     <a class="card" href={`${base}/posts/${p.id}/`} data-type={p.data.type}>
       <div class="meta">
         <span class="tag">{POST_TYPES[p.data.type]}</span>
-        <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time>
+        <span>Last edited <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></span>
         {p.data.draft && <span class="unverified">draft</span>}
       </div>
       <h2>{p.data.title}</h2>
