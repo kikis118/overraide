@@ -49,3 +49,14 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 3em 0; }
 .filters { display: flex; gap: 8px; flex-wrap: wrap; font: 13px var(--mono); margin-bottom: 10px; }
 .filters button { font: inherit; color: var(--dim); background: none; cursor: pointer; border: 1px solid var(--line); padding: 2px 10px; border-radius: 99px; }
 .filters button.on, .filters button:hover { color: var(--text); border-color: var(--dim); }
+
+/* technical terms with a plain-English explanation on hover / tap / keyboard focus */
+.term { position: relative; border-bottom: 1px dotted var(--dim); cursor: help; }
+.term::after {
+  content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%);
+  width: max-content; max-width: 300px; padding: 8px 10px; border-radius: 4px;
+  background: var(--panel); border: 1px solid var(--line); color: var(--text);
+  font: 14px/1.45 var(--sans); white-space: normal; text-align: left;
+  opacity: 0; pointer-events: none; transition: opacity .12s; z-index: 10;
+}
+.term:hover::after, .term:focus::after { opacity: 1; }

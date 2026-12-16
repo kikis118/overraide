@@ -8,7 +8,7 @@ cover: "/media/v1-eyes.jpg"
 refs: [man-with-a-movie-camera, prince-hensley-1992, mobbs-2006, opray-2003, snow-la-region-centrale, kerbl-2023]
 ---
 
-The first full cut of OVERRAIDE was exported on 10 October. It is 2:37 long. I shot every frame of it in one room between the 1st and 4th of October, and I cut every frame of it myself, by hand, in Premiere. No script was making the cuts yet. It's the version where I decide everything, and it works as the template for what came after.
+The first full cut of OVERRAIDE was exported on 10 October. It is 2:37 long. I shot every frame of it in one room between the 1st and 4th of October, and I cut every frame of it myself, by hand, in Premiere. No script was making the cuts yet. Every decision in it is mine, and it ended up being the template for what came after.
 
 <div class="embed"><iframe src="https://player.vimeo.com/video/1235925352" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="OVERRAIDE v1"></iframe></div>
 
@@ -18,9 +18,9 @@ It follows one person at a desk through a single sitting. The room is quiet and 
 
 ![The machine's answer.](/media/v1-reply.jpg)
 
-It's about the future, or really the present catching up with it. The technology I use every day has changed how I work in a matter of months, and I wanted to capture that while it's still happening. I deliberately didn't pick a side. The film doesn't say this is good or bad, it doesn't warn anyone and it doesn't celebrate it either. It just shows where the technology is right now and how fast it's moving, and leaves the opinion to whoever's watching.
+It's about where technology is heading, and how fast it's already changing things. The technology I use every day has changed how I work in a matter of months, and I wanted to capture that while it's still happening. I deliberately didn't pick a side. The film doesn't say this is good or bad, it doesn't warn anyone and it doesn't celebrate it either. It just shows where the technology is right now and how fast it's moving, and leaves the opinion to whoever's watching.
 
-The eyes are the one thing I keep coming back to. That's the Kuleshov idea, the same face cut against different things and the audience reads a different feeling into it each time. Whether the original experiment really worked is still argued about (Prince and Hensley 1992), but it has since been shown under controlled conditions (Mobbs et al. 2006). In v1 the eyes never change. What they're looking at does.
+The eyes are the one thing I keep coming back to. That's the Kuleshov idea, the same face cut against different things and the audience reads a different feeling into it each time. Whether the original experiment really worked is still argued about (Prince and Hensley 1992), but it has since been shown under controlled conditions (Mobbs et al. 2006). In v1 the eyes stay the same the whole way through, and only what they're looking at changes.
 
 ![The eyes, which I keep coming back to.](/media/v1-eyes.jpg)
 
@@ -32,7 +32,7 @@ Everything was shot on a Sony FX30 in S-Log3, 4K 25p, with 100fps for the slow m
 
 ![Hands on the keyboard, before anything happens.](/media/v1-keys.jpg)
 
-It's a one-person shoot, so it's also very DIY. The logo is a good example. My PC has a Corsair liquid cooler with a small round LCD screen on the pump, which normally just shows the CPU temperature. I made a short OVERRAIDE logo animation in After Effects, loaded it onto that screen through Corsair's iCUE software, and filmed it inside the case, with one of the red bike lights pointed at it so the red spills over the pump and the tubes. So the title of the film is literally being shown by the computer itself, which felt right for a film about a machine taking over.
+It's a one-person shoot, so it's also very DIY. The logo is a good example. My PC has a Corsair liquid cooler with a small round LCD screen on the pump, which normally just shows the CPU temperature. I made a short OVERRAIDE logo animation in After Effects, loaded it onto that screen through Corsair's iCUE software, and filmed it inside the case, with one of the red bike lights pointed at it so the red spills over the pump and the tubes. I liked that the title is shown by the computer itself, since the film is about a machine taking over.
 
 ![The cooler screen, before it gets taken over.](/media/v1-cooler.jpg)
 
@@ -46,4 +46,4 @@ It was the first time the whole idea sat on one timeline, so it showed me what w
 
 It's also very much what O'Pray describes as the artisanal side of avant-garde film, one person doing every job by hand, camera, light, edit, even the logo on the cooler. Vertov put the editor, Elizaveta Svilova, on screen in *Man with a Movie Camera*, and v1 does something similar with me. But it's still me *showing* a machine taking over, not a machine actually doing it.
 
-That's where I turned towards the technology itself. v1 is all my hand, so the next question was what happens when I stop making the cuts. Write the rules down, and let a script cut the same footage, and my past work, to the beat. v1 stays in this diary as the baseline, the cut made entirely by a person, to compare everything else against.
+That's where I turned towards the technology itself. v1 is all my hand, so the next question was what happens when I stop making the cuts. Write the rules down, and let a script cut the same footage, and my past work, to the beat. I've kept v1 here as the version made completely by me, to compare the later one against.
