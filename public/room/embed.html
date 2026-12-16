@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>The room in 3D</title>
+  <style>
+    :root { --bg: #0b0d10; --ink: #e8eaed; --dim: #8b929b; --line: #23282f; --glow: #7fb8ff; }
+    html, body { margin: 0; height: 100%; background: #050607; color: var(--ink); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; overflow: hidden; }
+    #viewer { position: absolute; inset: 0; }
+    #viewer canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+    #viewer canvas:active { cursor: grabbing; }
+    .veil { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; z-index: 2; transition: opacity .5s;
+            background: radial-gradient(ellipse at center, rgba(11,13,16,.25), rgba(11,13,16,.85)), url("hero.jpg") center / cover; }
+    .veil.gone { opacity: 0; pointer-events: none; }
+    button { font: 600 13px system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); background: rgba(255,255,255,.08);
+             border: 1px solid #3a4049; padding: 13px 24px; border-radius: 99px; cursor: pointer; }
+    button:hover { border-color: var(--glow); }
+    .veil small { display: block; margin-top: 10px; color: #b9c0c8; font-size: 12px; letter-spacing: .06em; }
+    .bar { position: absolute; left: 10px; bottom: 10px; z-index: 3; display: flex; gap: 10px; align-items: center; color: var(--dim); font-size: 12px; }
+    .bar button { padding: 5px 12px; font-size: 11px; letter-spacing: .08em; background: rgba(0,0,0,.55); }
+    .bar[hidden] { display: none; }
+  </style>
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.min.js", "three/addons/": "./vendor/three/addons/", "@sparkjsdev/spark": "./vendor/spark/spark.module.min.js" } }
+  </script>
+</head>
+<body>
+  <div id="viewer">
+    <div class="veil" id="veil"><div><button id="enter">Enter the room</button><small>Interactive 3D · 48 MB · best on a laptop or desktop</small></div></div>
+  </div>
+  <div class="bar" id="bar" hidden><button id="reset">Reset view</button><span>Drag to look around · scroll to move closer</span></div>
+  <span id="msg" style="position:absolute;right:10px;bottom:12px;z-index:3;color:#8b929b;font-size:12px"></span>
+
+  <script type="module">
+    import { createSplatViewer, webgl2Available } from "./js/splat.js";
+    const $ = (id) => document.getElementById(id);
+    let viewer = null;
+    $("enter").addEventListener("click", async () => {
+      if (!webgl2Available()) { $("msg").textContent = "This browser can't show the 3D room (WebGL 2 is unavailable)."; return; }
+      $("enter").disabled = true;
+      $("enter").textContent = "Loading…";
+      viewer = createSplatViewer($("viewer"), { onStatus: (s) => { if (s === "error") $("msg").textContent = "The room failed to load."; } });
+      const ok = await viewer.load({ url: "splats/room.splat", fileType: "splat", up: [0, 0, 1], view: { position: [1.35, 12.65, 8.24], target: [1.35, 10.15, -5.76] } });
+      if (ok) { $("veil").classList.add("gone"); $("bar").hidden = false; }
+      else { $("enter").disabled = false; $("enter").textContent = "Try again"; }
+    });
+    $("reset").addEventListener("click", () => viewer && viewer.reset());
+  </script>
+</body>
+</html>

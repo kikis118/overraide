@@ -6,7 +6,7 @@ summary: "Everything in it I shot or edited myself at some point, but this time 
 draft: false
 submission: true
 cover: "/media/bg-enter.jpg"
-refs: [arnulf-rainer, the-flicker, conner-a-movie, lipsett-21-87, menkman-2011, murata-monster-movie, steyerl-2009, eye-machine, man-with-a-movie-camera, whitney-catalog, opray-2003, ramey-2016, russett-starr, mommy]
+refs: [snow-la-region-centrale, kerbl-2023, arnulf-rainer, the-flicker, conner-a-movie, lipsett-21-87, menkman-2011, murata-monster-movie, steyerl-2009, eye-machine, man-with-a-movie-camera, whitney-catalog, opray-2003, ramey-2016, russett-starr, mommy]
 ---
 
 Every frame in this film has a story. The red doorway, the skull mask in front of the sign, the hands on the keys - I shot or cut all of it myself at some point over the last few months, for clients and mostly against deadlines, and none of it was made for this film. What I wanted to find out is what happens to all of that footage when I am no longer the one cutting it.
@@ -49,7 +49,7 @@ The beat decides when to cut, but not what to cut to. The script ran <span class
 
 ## The glitches
 
-v1 used <span class="term" tabindex="0" data-tip="An effect made by deleting the keyframes in a compressed video, so the movement of one shot drags the pixels of another. It's a common plugin now.">datamosh</span>, and it looked like a plugin, so it was taken out. I wrote the new glitches myself, and each one only lasts a frame or two on the cut - <span class="term" tabindex="0" data-tip="Video is compressed in small square blocks. Swapping some of them with the previous shot copies what a broken stream looks like when it loses data.">Macroblocks</span> from the previous shot breaking through, rows slipping sideways, the colours splitting, and <span class="term" tabindex="0" data-tip="In a few rows, the bright pixels get sorted by brightness, so the light smears into streaks. Nothing a camera does could make that.">pixel sorting</span>. They happen more often as the film speeds up. Menkman (2011) describes the glitch as the moment the medium becomes visible, and that is what I was aiming for. There are no white flashes anywhere, because of photosensitivity.
+I decided which glitches there should be and how they behave, and each one only lasts a frame or two on the cut - <span class="term" tabindex="0" data-tip="Video is compressed in small square blocks. Swapping some of them with the previous shot copies what a broken stream looks like when it loses data.">Macroblocks</span> from the previous shot breaking through, rows slipping sideways, the colours splitting, and <span class="term" tabindex="0" data-tip="In a few rows, the bright pixels get sorted by brightness, so the light smears into streaks. Nothing a camera does could make that.">pixel sorting</span>. They happen more often as the film speeds up. Menkman (2011) describes the glitch as the moment the medium becomes visible, and that is what I was aiming for. There are no white flashes anywhere, because of photosensitivity.
 
 ![Four of the glitches. Macroblocks at the Enter key, row slips on the skull, rows breaking up, and an RGB split.](/media/tech-glitches.jpg)
 
@@ -64,3 +64,10 @@ The music changes with what is on screen - muffled in the room and full over my 
 *A Movie* (Conner, 1958) and *21-87* (Lipsett, 1963) are both built out of footage shot for something else, and my B-roll works as my own found footage. *Monster Movie* (Murata, 2005) used datamosh as art long before it became a preset. Steyerl's poor image (2009) describes the B-roll well, compressed and re-cut many times over. *Eye/Machine* (Farocki, 2001–03) is about images made by machines for other machines, whereas this is a machine editing a person's footage for people to watch.
 
 O'Pray (2003) describes most avant-garde film as made by hand, one person doing every job, and v1 was exactly that. This version keeps that part - I shot or cut every frame at some point - and hands only the editing itself over to the machine.
+
+## The room in 3D
+
+The ending of the film is a <span class="term" tabindex="0" data-tip="A 3D scene rebuilt from ordinary video, made of millions of soft coloured blobs (splats) that together look like a photograph from any angle.">Gaussian splat</span> (Kerbl et al., 2023) of my room, and the same room can be explored below. I filmed the empty room with my phone, walking slowly around it, and trained the splat from that footage in <span class="term" tabindex="0" data-tip="Postshot is a desktop app that turns ordinary video or photos into a Gaussian splat by training it on the graphics card. I trained this one on an RTX 3080 Ti.">Postshot</span> on my own PC. The raw result was a 708 MB file, which I then cleaned up in Blender - removing the floaters and the noise around the edges of the room - and compressed into a 48 MB version of around 1.5 million splats that runs in a browser. In the film the camera moves through this room in a way no person could film, the same idea as *La Région Centrale* (Snow, 1971), and here the viewer can do the same.
+
+<div class="embed splat"><iframe src="../../room/embed.html" title="The room as an interactive Gaussian splat" loading="lazy" allow="fullscreen"></iframe></div>
+
