@@ -11,7 +11,7 @@ const siteName = "overraide";
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title ? `${title} · ${siteName}` : siteName}</title>
+  <title>{title ? `${title} - ${siteName}` : siteName}</title>
   <meta name="description" content={description} />
   {!LAUNCHED && <meta name="robots" content="noindex, nofollow" />}
   <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
@@ -32,6 +32,6 @@ const siteName = "overraide";
     </div>
   </header>
   <main class="wrap"><slot /></main>
-  <footer class="site"><div class="wrap">CIN506 Experimental Film and Animation · Ulster University</div></footer>
+  <footer class="site"><div class="wrap">CIN506 Experimental Film and Animation - Ulster University</div></footer>
 </body>
 </html>

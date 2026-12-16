@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { POST_TYPES } from "../content.config";
+import { wordCount } from "../lib/words";
 
 const posts = (await getCollection("posts", (p) => import.meta.env.DEV || !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
@@ -28,6 +29,7 @@ const used = Object.entries(POST_TYPES).filter(([k]) => posts.some((p) => p.data
       <div class="meta">
         <span class="tag">{POST_TYPES[p.data.type]}</span>
         <span>Last edited <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></span>
+        <span>{wordCount(p.body).toLocaleString("en-GB")} words</span>
         {p.data.draft && <span class="unverified">draft</span>}
       </div>
       <h2>{p.data.title}</h2>

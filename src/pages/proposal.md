@@ -11,7 +11,7 @@ Copyright Kristians 08/10/2026
 
 ![Three frames from OVERRAIDE: a wall of screens, an eye with a monitor reflected in it, and an editor at a desk in the dark.](/media/proposal-frames.jpg)
 
-<span class="wip">Work in progress · in post-production</span>
+<span class="wip">Work in progress - in post-production</span>
 
 </figure>
 
