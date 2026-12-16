@@ -38,7 +38,7 @@ It is a one-person shoot, so a lot of it is DIY, and the logo is a good example.
 
 ![The logo in After Effects, played on the cooler screen, lit with a red bike light.](/media/v1-logo.jpg)
 
-The ending uses a Gaussian splat of the empty room (Kerbl et al., 2023), reconstructed in 3D from phone footage, so the camera can move through the room in a way no person could film. *La Région Centrale* (Snow, 1971) did the same with a camera mounted on a machine, moving in ways no operator could.
+The ending uses a [Gaussian splat of the empty room](/posts/2026-12-07-beat-glitch-cutting-to-a-grid/#room-3d) (Kerbl et al., 2023), reconstructed in 3D from phone footage, so the camera can move through the room in a way no person could film. *La Région Centrale* (Snow, 1971) did the same with a camera mounted on a machine, moving in ways no operator could.
 
 ## What it showed me
 

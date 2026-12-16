@@ -59,10 +59,12 @@ The music changes with what is on screen - muffled in the room and full over my 
 
 The splat (Kerbl et al., 2023) is of my own room, and the same room can be explored here - click to enter, then drag to look around. I filmed the empty room with my phone, walking slowly around it, and trained the splat from that footage in <span class="term" tabindex="0" data-tip="Postshot is a desktop app that turns ordinary video or photos into a Gaussian splat by training it on the graphics card. I trained this one on an RTX 3080 Ti.">Postshot</span> on my own PC. The raw result was a 708 MB file, which I then cleaned up in Blender - removing the floaters and the noise around the edges of the room - and compressed into a 48 MB version of around 1.5 million splats that runs in a browser. In the film the camera moves through this room in a way no person could film, the same idea as *La Région Centrale* (Snow, 1971), and here the viewer can do the same. This is not how a Gaussian splat would normally look. A proper capture uses far more footage from far more angles, so the room resolves into a clean, recognisable environment rather than the smeared, dreamy version here. The mess is deliberate - I kept the capture loose so the room looks the way a machine half-remembers it, which suits the end of a film where nobody is left in it.
 
-<div class="embed splat"><iframe src="../../room/embed.html" title="The room as an interactive Gaussian splat" loading="lazy" allow="fullscreen"></iframe></div>
+<div class="embed splat" id="room-3d"><iframe src="../../room/embed.html" title="The room as an interactive Gaussian splat" loading="lazy" allow="fullscreen"></iframe></div>
 
 ## Theory and influences
 
 *A Movie* (Conner, 1958) and *21-87* (Lipsett, 1963) are both built out of footage shot for something else, and my B-roll works as my own found footage. *Monster Movie* (Murata, 2005) used datamosh as art long before it became a preset. Steyerl's poor image (2009) describes the B-roll well, compressed and re-cut many times over. *Eye/Machine* (Farocki, 2001–03) is about images made by machines for other machines, whereas this is a machine editing a person's footage for people to watch.
 
 O'Pray (2003) describes most avant-garde film as made by hand, one person doing every job, and v1 was exactly that. This version keeps that part - I shot or cut every frame at some point - and hands only the editing itself over to the machine.
+
+*Music: ‘Sit Down’ by Tigerblood Jewel, licensed from [Epidemic Sound](https://www.epidemicsound.com).*
