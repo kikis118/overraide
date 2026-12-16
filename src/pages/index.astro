@@ -22,7 +22,7 @@ const fmt = (d: Date) => d.toLocaleDateString("en-GB", { day: "numeric", month: 
     <a class="card" href={`${base}/posts/${p.id}/`} data-type={p.data.type}>
       <div class="meta">
         <span class="tag">{POST_TYPES[p.data.type]}</span>
-        {p.data.submission && <span class="tag submission">Coursework submission</span>}
+        <span class="tag submission">Coursework 2 submission</span>
         <span>Last edited <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></span>
         <span>{wordCount(p.body).toLocaleString("en-GB")} words</span>
         {p.data.draft && <span class="unverified">draft</span>}

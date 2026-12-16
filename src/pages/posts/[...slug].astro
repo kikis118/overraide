@@ -27,7 +27,7 @@ const reading = d.reading ? await getEntry(d.reading) : undefined;
     <p class="hint"><span class="i" aria-hidden="true">i</span><span>Click any image to enlarge it, scroll to zoom. Hover over <span class="dotted">dotted words</span> for an explanation.</span></p>
     <div class="meta">
       <span class="tag">{POST_TYPES[d.type]}</span>
-      {d.submission && <span class="tag submission">Coursework submission</span>}
+      <span class="tag submission">Coursework 2 submission</span>
       <span>Last edited <time datetime={d.date.toISOString()}>{fmt(d.date)}</time></span>
       <span>{words.toLocaleString("en-GB")} words</span>
       {d.day && <span>Shoot day {d.day}{d.setups?.length ? ` - setups ${d.setups.join(", ")}` : ""}</span>}
